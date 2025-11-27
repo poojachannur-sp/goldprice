@@ -1,0 +1,5 @@
+{
+  "name": "GoldCast AI",
+  "description": "Comparative analysis of LSTM and XGBoost models for daily gold price prediction.",
+  "requestFramePermissions": []
+}
